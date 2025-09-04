@@ -1,0 +1,12 @@
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/bin/Debug/net7.0/Domain.deps.json
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/bin/Debug/net7.0/Domain.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/bin/Debug/net7.0/Domain.pdb
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.csproj.AssemblyReference.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.AssemblyInfoInputs.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.AssemblyInfo.cs
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.csproj.CoreCompileInputs.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/refint/Domain.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/Domain.pdb
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Domain/obj/Debug/net7.0/ref/Domain.dll

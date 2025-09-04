@@ -1,0 +1,15 @@
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/bin/Debug/net7.0/Infrastructure.deps.json
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/bin/Debug/net7.0/Infrastructure.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/bin/Debug/net7.0/Infrastructure.pdb
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/bin/Debug/net7.0/Domain.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/bin/Debug/net7.0/Domain.pdb
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.csproj.AssemblyReference.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.AssemblyInfoInputs.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.AssemblyInfo.cs
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.csproj.CoreCompileInputs.cache
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.csproj.CopyComplete
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/refint/Infrastructure.dll
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/Infrastructure.pdb
+/Users/MateoMunguia/Desktop/FarmacorpPOS/Infrastructure/obj/Debug/net7.0/ref/Infrastructure.dll
